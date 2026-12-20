@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Find what to revise next with a free, offline, one-question-at-a-time study sprint.">
+<meta name="theme-color" content="#111827"><title>Blindspot Sprint</title>
+<style>
+:root{color-scheme:dark;--bg:#101522;--panel:#1a2132;--line:#374057;--ink:#f7f5ef;--muted:#bbc3d6;--lime:#d8fd79;--pink:#ffb5ce;--soft:#aab8ff;--r:24px}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#28324e 0%,transparent 38%),var(--bg);color:var(--ink);font:16px/1.53 system-ui,sans-serif;min-height:100vh}button,input,textarea,select{font:inherit}button,select{cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--soft);outline-offset:3px}input,textarea,select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:11px;color:var(--ink);background:#101622}label{display:block;font-weight:650;margin-bottom:7px}small,.muted{color:var(--muted)}small{font-size:.875rem}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.45rem,6.8vw,5.35rem);line-height:.98;letter-spacing:-.08em;max-width:780px}h2{font-size:clamp(1.6rem,3.8vw,2.4rem);line-height:1.13;letter-spacing:-.04em}h3{font-size:1.16rem;line-height:1.25}a{color:var(--lime)}.wrap{width:min(1120px,100% - 36px);margin:auto}.mast{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);gap:10px}.brand{font-weight:850;font-size:1.03rem;display:flex;align-items:center;gap:10px}.logo{width:34px;height:34px;display:grid;place-items:center;background:var(--lime);color:var(--bg);border-radius:10px;font-weight:1000}.badge,.eyebrow{font-weight:750;font-size:.73rem;letter-spacing:.13em;text-transform:uppercase}.badge{color:var(--lime);padding:5px 10px;border:1px solid var(--line);border-radius:100px;white-space:nowrap}.eyebrow{color:var(--lime);margin-bottom:13px}.hero{padding:clamp(34px,6vw,78px) 0 29px}.hero p:not(.eyebrow){max-width:580px;margin-top:18px;font-size:1.075rem;color:var(--muted)}.hero em{font-style:normal;color:var(--lime)}.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:18px;align-items:start}.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:clamp(16px,3vw,30px);box-shadow:0 12px 35px #0b101744}.stack>*+*{margin-top:15px}.actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.btn{display:inline-flex;justify-content:center;align-items:center;max-width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 15px;min-height:44px;background:#232c42;color:var(--ink);font-weight:720}.btn:hover:not(:disabled){filter:brightness(1.13)}.btn.primary{background:var(--lime);color:#182207;border-color:transparent}.btn.small{font-size:.90rem;padding:8px 11px}.notice{font-size:.94rem;color:var(--pink)}.meter{height:8px;background:#303a50;border-radius:20px;overflow:hidden}.meter span{display:block;height:100%;background:var(--lime);border-radius:20px}.row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pill{font-size:.76rem;font-weight:730;background:#29334a;border-radius:24px;padding:3px 8px;white-space:nowrap}.topics{list-style:none;padding:0;margin:0;display:grid;gap:11px}.topics li{padding-bottom:9px;border-bottom:1px solid #323b50;font-size:.93rem;overflow-wrap:anywhere}.topic-progress{display:flex;gap:3px;flex-wrap:wrap;margin-top:6px}.bit{height:5px;flex:1 1 4px;max-width:18px;border-radius:10px;background:#606983}.bit.got{background:var(--lime)}.bit.fix{background:var(--pink)}.bit.skip{background:#96a8ff}.feedback{border-left:4px solid var(--soft);background:#101622;border-radius:9px;padding:13px 15px;overflow-wrap:anywhere}.feedback.ok{border-color:var(--lime)}.feedback.problem{border-color:var(--pink)}.feedback>p+p{margin-top:7px}.summary-item{background:#121927;border:1px solid #313d55;padding:13px;border-radius:13px}.summary-item p{margin-top:5px}.summary-item strong{color:var(--lime)}textarea{min-height:100px;resize:vertical}.importer{margin-top:18px}summary{cursor:pointer;font-weight:750}.importer[open] summary{margin-bottom:13px}.foot{padding:21px 0 32px;color:var(--muted);font-size:.88rem}.score{font-size:clamp(2.3rem,7vw,4.3rem);line-height:.95;color:var(--lime);font-weight:900;letter-spacing:-.065em}.tag{font-size:.9rem;color:var(--soft)}.padtop{margin-top:22px}.feedback pre{white-space:pre-wrap;overflow-wrap:anywhere}.wide{width:100%}.nums{font-variant-numeric:tabular-nums}.example{white-space:pre-wrap;overflow-wrap:anywhere;background:#101622;border-radius:10px;padding:9px;font-size:.82rem}h2,h3{overflow-wrap:anywhere}@media(max-width:710px){.grid{grid-template-columns:1fr}.wrap{width:calc(100% - 24px)}.hero{padding-top:32px}.badge{font-size:.63rem}.panel{border-radius:18px}.mast{padding-block:13px}.btn{min-height:46px}.panel+.panel{margin-top:0}}@media(prefers-reduced-motion:no-preference){.btn,.meter span{transition:filter .15s,width .22s}}
+</style></head>
+<body><div class="wrap">
+<header class="mast"><div class="brand"><div class="logo" aria-hidden="true">B</div> Blindspot Sprint</div><div class="badge">Offline · no account</div></header>
+<main><section class="hero" id="hero"><p class="eyebrow">TYPE IT. DON’T GUESS IT.</p><h1>Find what you <em>actually</em> need to revise.</h1><p>One typed question per topic. Get a list of the mistakes to fix and a study plan for the time you have.</p></section>
+<p id="status" role="status" class="notice" hidden></p>
+<div class="grid">
+  <section class="panel stack" aria-label="Study sprint">
+    <div id="home" class="stack">
+      <h2>Start a sprint</h2><p class="muted" id="deckMeta"></p>
+      <div><label for="deckSelect">Question set</label><select id="deckSelect"></select></div>
+      <div class="actions"><button type="button" class="btn primary" id="quick">One per topic</button><button type="button" class="btn" id="full">Every question</button></div>
+      <small>No multiple choice. Written answers are self-marked.</small>
+      <details class="importer" id="builder"><summary>Use your own questions</summary>
+        <div class="stack"><p class="muted">Paste a deck or load a shared JSON file. For text decks, put the title on line 1, then use tabs between the topic, question and answer.</p>
+        <div><label for="custom">Deck text</label><textarea id="custom" spellcheck="false" placeholder="My revision deck"></textarea></div>
+        <div class="actions"><button class="btn small" id="loadText">Load text deck</button><button class="btn small" id="fillExample">Fill example</button></div>
+        <div><label for="importFile">Open a deck file</label><input id="importFile" type="file" accept=".json,.txt,.tsv,application/json,text/plain"></div>
+        <p class="notice" id="importError" role="alert" hidden></p></div>
+      </details>
+      <div class="actions"><button class="btn small" id="getDeck">Download deck</button><button class="btn small" id="shareDeck">Copy deck link</button></div>
+      <small id="shareHint">Deck links include questions and answers, not your results.</small>
+    </div>
+    <div id="quiz" class="stack" hidden>
+      <div class="row"><span class="eyebrow" style="margin:0" id="counter"></span><span class="pill" id="topic"></span></div>
+      <div class="meter" aria-hidden="true"><span id="bar"></span></div>
+      <h2 id="question" tabindex="-1"></h2>
+      <form class="stack" id="answerForm">
+        <div><label for="answer">Your answer</label><textarea id="answer" dir="auto" rows="2" autocomplete="off" placeholder="Type from memory…" maxlength="1500"></textarea></div>
+        <div class="actions"><button class="btn primary" type="submit" id="check">Check answer</button><button class="btn" type="button" id="skip">Skip</button></div>
+      </form>
+      <div class="feedback" id="feedback" role="status" hidden></div>
+      <div class="actions" id="nextWrap" hidden><button class="btn primary" id="next">Next question</button><button class="btn" id="override" hidden>I got it right</button><button class="btn" id="correctDown" hidden>Needs practice</button></div>
+      <div class="actions"><button class="btn small" id="end">Finish this run</button><small id="quizHelp">Tip: Ctrl/⌘ + Enter checks your answer.</small></div>
+    </div>
+    <div id="result" class="stack" hidden>
+      <p class="eyebrow">YOUR STUDY RECEIPT</p><div class="score nums" id="score"></div><h2 id="resultTitle" tabindex="-1">Here’s what to study next.</h2><p id="verdict" class="muted"></p>
+      <div><label for="budget">Time you have</label><select id="budget"><option value="5">5 minutes</option><option value="10">10 minutes</option><option value="15" selected>15 minutes</option><option value="30">30 minutes</option></select></div>
+      <div id="plan" class="stack"></div><div class="actions"><button class="btn primary" id="retry">Retry misses</button><button class="btn" id="saveCard">Save study card</button><button class="btn" id="homeBtn">Start another</button></div>
+      <small>The card includes topic names and counts, not questions or your answers.</small>
+    </div>
+  </section>
+  <aside class="panel stack" aria-labelledby="coverTitle">
+    <p class="eyebrow">COVERAGE MAP</p><h2 id="coverTitle">What’s in the deck?</h2><p id="coverMeta" class="muted"></p><ul id="topicList" class="topics"></ul>
+    <small>✓ Got it · △ Review · → Skipped · • Not tried</small>
+  </aside>
+</div></main>
+<footer class="foot">Nothing is uploaded. Custom decks stay in this tab unless you download or share them. No tracking.</footer>
+</div>
+<noscript><p>This page needs JavaScript. You can open the bundled questions and answers as a plain-text revision sheet instead.</p></noscript>
+<script>/* Pure, dependency-free sprint engine. */
+const Engine = (() => {
+  const clean = s => s.normalize("NFC").toLowerCase().replace(/[\u2018\u2019]/g, "'")
+    .trim().replace(/[\s]+/g, " ").replace(/[.!?]+$/, "").trim();
+  const bare = s => clean(s).normalize("NFD").replace(/\p{M}/gu, "").replace(/ß/g, "ss");
+  function grade(card, input) {
+    if (!input.trim()) return "skip";
+    if (card.mode === "rubric") return "review";
+    if (card.answers.some(x => clean(x) === clean(input))) return "got";
+    if (card.answers.some(x => bare(x) === bare(input))) return "spelling";
+    return "miss";
+  }
+  function validate(raw) {
+    if (!raw || typeof raw !== "object" || raw.version !== 1) throw Error("Use a version 1 deck.");
+    const valid = (x, max) => typeof x === "string" && x.trim().length > 0 && x.length <= max;
+    if (!valid(raw.title, 80)) throw Error("Give your deck a title (1–80 characters).");
+    if (!Array.isArray(raw.cards) || !raw.cards.length || raw.cards.length > 200)
+      throw Error("A deck needs 1–200 questions.");
+    const prompts = new Set(), topics = new Set();
+    const cards = raw.cards.map((row, i) => {
+      if (!row || !valid(row.topic, 40) || !valid(row.prompt, 300) ||
+          !Array.isArray(row.answers) || !row.answers.length || row.answers.length > 8 ||
+          row.answers.some(x => !valid(x, 650)) ||
+          (row.mode !== undefined && !["exact", "rubric"].includes(row.mode)) ||
+          (row.note !== undefined && (typeof row.note !== "string" || row.note.length > 500))) {
+        throw Error("Check topic, question and answers on card " + (i + 1) + ".");
+      }
+      const key = clean(row.topic) + "\u0000" + clean(row.prompt);
+      if (prompts.has(key)) throw Error("Duplicate question on card " + (i + 1) + ".");
+      prompts.add(key);
+      topics.add(row.topic.trim());
+      return {topic: row.topic.trim(), prompt: row.prompt.trim(), answers: row.answers.map(x=>x.trim()),
+              mode: row.mode || "exact", note: (row.note || "").trim()};
+    });
+    if (topics.size > 18) throw Error("Keep each deck to 18 topics or fewer.");
+    return {version: 1, title: raw.title.trim(), cards};
+  }
+  function parse(text) {
+    if (text.length > 196608) throw Error("Deck exceeds the 192 Ki-character limit.");
+    if (text.trim().startsWith("{")) {
+      try { return validate(JSON.parse(text)); }
+      catch (e) { throw e instanceof SyntaxError ? Error("That JSON is not valid.") : e; }
+    }
+    const lines = text.split(/\r?\n/);
+    const title = lines.shift()?.trim().replace(/^#\s*/, "");
+    const cards = lines.flatMap((line, i) => {
+      if (!line.trim()) return [];
+      const cols = line.split("\t").map(x=>x.trim());
+      if (cols.length < 3 || cols.length > 5)
+        throw Error("Line " + (i + 2) + ": separate topic, question and answer with tabs.");
+      const [topic, prompt, answer, note, mode] = cols;
+      return [{topic, prompt, answers: answer.split(" || ").map(s=>s.trim()),
+               note, mode: mode || undefined}];
+    });
+    return validate({version: 1, title, cards});
+  }
+  function order(deck, mode, previous = []) {
+    const groups = new Map();
+    deck.cards.forEach((card, i) => {
+      if (!groups.has(card.topic)) groups.set(card.topic, []);
+      groups.get(card.topic).push(i);
+    });
+    if (mode === "retry") return previous.flatMap((r, i) => ["miss","spelling","skip"].includes(r) ? [i] : []);
+    if (mode === "full") return [...groups.values()].flat();
+    return [...groups.values()].map(g=>g[0]);
+  }
+  function analyze(deck, results) {
+    const rows = new Map();
+    deck.cards.forEach((q, i) => {
+      if (!rows.has(q.topic)) rows.set(q.topic, {topic:q.topic, total:0, seen:0, got:0, fix:0, spelling:0, skip:0, sample:null});
+      const a = rows.get(q.topic), r = results[i];
+      a.total++;
+      if (!["got","miss","spelling","skip"].includes(r)) return;
+      a.seen++;
+      if (r === "got") a.got++;
+      if (r === "miss") { a.fix++; a.sample ??= q.prompt; }
+      if (r === "spelling") { a.spelling++; a.sample ??= q.prompt; }
+      if (r === "skip") { a.skip++; a.sample ??= q.prompt; }
+    });
+    return [...rows.values()];
+  }
+  function plan(rows, requested) {
+    const budget = Math.min(120, Math.max(5, Math.round(Number(requested) || 15)));
+    const ranked = rows.map((r, i) => ({...r, i, weight:3*r.fix + 2*r.spelling + 1.8*r.skip + (r.total-r.seen)/r.total}))
+                      .filter(r=>r.weight>0)
+                      .sort((a,b)=>b.weight-a.weight || a.i-b.i).slice(0, Math.min(3, Math.floor(budget/5)));
+    if (!ranked.length) return [];
+    const unit = Math.floor(budget/ranked.length);
+    return ranked.map((r,i)=>{
+      const action = r.fix ? "Check the model answer, then answer again without looking."
+        : r.spelling ? "Write the correct spelling from memory twice."
+        : r.skip ? "Read one example, then try the skipped question."
+        : "Try more questions in this topic with the full run.";
+      return {topic:r.topic, minutes:unit+(i<budget%ranked.length ? 1:0), action, sample:r.sample};
+    });
+  }
+  function linkData(deck) {
+    const bytes = new TextEncoder().encode(JSON.stringify(validate(deck)));
+    if (bytes.length > 12000) throw Error("This deck is too big for a link. Download the deck instead.");
+    return btoa(String.fromCharCode(...bytes)).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/g,"");
+  }
+  function fromLink(encoded) {
+    if (!/^[\w-]{1,16000}$/.test(encoded)) throw Error("This deck link is too large or damaged.");
+    try {
+      const bytes = Uint8Array.from(atob(encoded.replace(/-/g,"+").replace(/_/g,"/")), c=>c.charCodeAt(0));
+      return validate(JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes)));
+    } catch { throw Error("This deck link is damaged or incompatible."); }
+  }
+  return {grade, validate, parse, order, analyze, plan, linkData, fromLink};
+})();
+if (typeof module !== "undefined" && module.exports) module.exports = Engine;
+
+const STARTERS = [
+  {
+    "version": 1,
+    "title": "German · First steps",
+    "cards": [
+      {
+        "topic": "haben & sein",
+        "prompt": "Complete: Ich ___ zwei Brüder. (haben)",
+        "answers": [
+          "habe"
+        ],
+        "note": "ich habe, du hast, er/sie/es hat"
+      },
+      {
+        "topic": "haben & sein",
+        "prompt": "Complete: Wir ___ müde. (sein)",
+        "answers": [
+          "sind"
+        ],
+        "note": "ich bin, du bist, er/sie/es ist, wir sind"
+      },
+      {
+        "topic": "Numbers 1–30",
+        "prompt": "Write 12 in German.",
+        "answers": [
+          "zwölf"
+        ],
+        "note": "The vowel is ö."
+      },
+      {
+        "topic": "Numbers 1–30",
+        "prompt": "Write 27 in German.",
+        "answers": [
+          "siebenundzwanzig"
+        ],
+        "note": "Say the ones first: sieben-und-zwanzig."
+      },
+      {
+        "topic": "Alphabet",
+        "prompt": "Which German letter is pronounced like English ‘vay’? Type the letter.",
+        "answers": [
+          "w"
+        ],
+        "note": "German W is called ‘Weh’."
+      },
+      {
+        "topic": "Alphabet",
+        "prompt": "What letter is known as Eszett? Type the character or its name.",
+        "answers": [
+          "ß",
+          "Eszett",
+          "scharfes S"
+        ],
+        "note": "Its name is Eszett or scharfes S."
+      },
+      {
+        "topic": "Days",
+        "prompt": "Write ‘Tuesday’ in German.",
+        "answers": [
+          "Dienstag"
+        ],
+        "note": "Don’t mix it up with Donnerstag (Thursday)."
+      },
+      {
+        "topic": "Days",
+        "prompt": "Write ‘Thursday’ in German.",
+        "answers": [
+          "Donnerstag"
+        ],
+        "note": "Dienstag is Tuesday; Donnerstag is Thursday."
+      },
+      {
+        "topic": "Months",
+        "prompt": "Write ‘March’ in German.",
+        "answers": [
+          "März"
+        ],
+        "note": "The vowel is ä."
+      },
+      {
+        "topic": "Months",
+        "prompt": "Write ‘May’ in German.",
+        "answers": [
+          "Mai"
+        ],
+        "note": "It ends in i."
+      },
+      {
+        "topic": "Greetings",
+        "prompt": "How do you say ‘Good evening’ in German?",
+        "answers": [
+          "Guten Abend"
+        ],
+        "note": "Use Guten Abend when greeting someone."
+      },
+      {
+        "topic": "Greetings",
+        "prompt": "How do you say ‘See you later’?",
+        "answers": [
+          "Bis später"
+        ],
+        "note": "Bis bald is closer to ‘See you soon’."
+      },
+      {
+        "topic": "Classroom instructions",
+        "prompt": "Translate ‘Schlagt die Bücher auf!’",
+        "answers": [
+          "Open your books",
+          "Open the books"
+        ],
+        "note": "aufschlagen = to open a book at a page."
+      },
+      {
+        "topic": "Classroom instructions",
+        "prompt": "Translate ‘Setzt euch!’",
+        "answers": [
+          "Sit down",
+          "Take a seat"
+        ],
+        "note": "This is addressed to more than one student."
+      },
+      {
+        "topic": "Languages",
+        "prompt": "Write ‘French’ (the language) in German.",
+        "answers": [
+          "Französisch"
+        ],
+        "note": "Names of languages are capitalized as nouns."
+      },
+      {
+        "topic": "Languages",
+        "prompt": "Write ‘English’ (the language) in German.",
+        "answers": [
+          "Englisch"
+        ],
+        "note": "It ends in -isch."
+      },
+      {
+        "topic": "heißen, kommen, sprechen, wohnen",
+        "prompt": "Complete: Ich ___ aus Irland. (kommen)",
+        "answers": [
+          "komme"
+        ],
+        "note": "Use ich komme, du kommst, er/sie kommt."
+      },
+      {
+        "topic": "heißen, kommen, sprechen, wohnen",
+        "prompt": "Complete: Wo ___ du? (wohnen)",
+        "answers": [
+          "wohnst"
+        ],
+        "note": "Du usually takes -st."
+      },
+      {
+        "topic": "heißen, kommen, sprechen, wohnen",
+        "prompt": "Complete: Ich ___ Anna. (heißen)",
+        "answers": [
+          "heiße"
+        ],
+        "note": "You can also introduce yourself with Ich bin Anna."
+      },
+      {
+        "topic": "heißen, kommen, sprechen, wohnen",
+        "prompt": "Complete: Er ___ Deutsch. (sprechen)",
+        "answers": [
+          "spricht"
+        ],
+        "note": "The singular stem changes in du sprichst and er spricht."
+      },
+      {
+        "topic": "Written piece",
+        "prompt": "Write four German sentences: give a name, say where you come from, where you live and which language you speak. Invent the details.",
+        "answers": [
+          "Ich heiße Alex. Ich komme aus Irland. Ich wohne in Cork. Ich spreche Englisch."
+        ],
+        "note": "Give yourself credit if all four facts are clear, the verbs agree with ich and nouns are capitalized.",
+        "mode": "rubric"
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "title": "Science · Core concepts",
+    "cards": [
+      {
+        "topic": "Investigations",
+        "prompt": "What is the factor you deliberately change in an investigation called?",
+        "answers": [
+          "independent variable",
+          "the independent variable"
+        ],
+        "note": "The dependent variable is what you measure."
+      },
+      {
+        "topic": "Investigations",
+        "prompt": "What is the factor you measure called?",
+        "answers": [
+          "dependent variable",
+          "the dependent variable"
+        ],
+        "note": "This is the outcome."
+      },
+      {
+        "topic": "Lab safety",
+        "prompt": "On a chemical label, what does the flame pictogram mean?",
+        "answers": [
+          "flammable",
+          "flammability",
+          "fire hazard"
+        ],
+        "note": "It can signal flammable substances among other fire hazards."
+      },
+      {
+        "topic": "Lab safety",
+        "prompt": "What should you put on before a practical where liquid could splash into your eyes?",
+        "answers": [
+          "goggles",
+          "safety goggles",
+          "protective goggles",
+          "safety glasses"
+        ],
+        "note": "Wear appropriate eye protection."
+      },
+      {
+        "topic": "Cells",
+        "prompt": "Which cell structure controls what enters or leaves the cell?",
+        "answers": [
+          "cell membrane",
+          "the cell membrane",
+          "plasma membrane"
+        ],
+        "note": "The membrane regulates movement in and out."
+      },
+      {
+        "topic": "Cells",
+        "prompt": "Which structures carry out photosynthesis in plant cells?",
+        "answers": [
+          "chloroplasts",
+          "chloroplast"
+        ],
+        "note": "Chloroplasts contain chlorophyll."
+      },
+      {
+        "topic": "Microscopes",
+        "prompt": "What do you call the lens closest to the specimen?",
+        "answers": [
+          "objective",
+          "objective lens",
+          "the objective lens"
+        ],
+        "note": "The eyepiece is closest to your eye."
+      },
+      {
+        "topic": "Measurement",
+        "prompt": "A 45 g block occupies 15 cm³. What is its density in g/cm³? Type the number only.",
+        "answers": [
+          "3"
+        ],
+        "note": "Density = mass ÷ volume = 45 ÷ 15."
+      },
+      {
+        "topic": "Measurement",
+        "prompt": "What quantity does a balance measure?",
+        "answers": [
+          "mass"
+        ],
+        "note": "Grams are a unit of mass."
+      },
+      {
+        "topic": "States of matter",
+        "prompt": "Name the change of state from gas to liquid.",
+        "answers": [
+          "condensation"
+        ],
+        "note": "Condensation forms a liquid from a gas."
+      },
+      {
+        "topic": "Mixtures",
+        "prompt": "In sugar water, what is the solute?",
+        "answers": [
+          "sugar",
+          "the sugar"
+        ],
+        "note": "A solute is dissolved in a solvent."
+      },
+      {
+        "topic": "Separation",
+        "prompt": "Which method separates insoluble sand from water using filter paper?",
+        "answers": [
+          "filtration",
+          "filtering"
+        ],
+        "note": "The sand remains as residue."
+      },
+      {
+        "topic": "Separation",
+        "prompt": "Which method can separate soluble inks into different dyes on paper?",
+        "answers": [
+          "chromatography",
+          "paper chromatography"
+        ],
+        "note": "Different dyes move different distances with the solvent."
+      }
+    ]
+  }
+];
+
+(() => {
+  const $ = id => document.getElementById(id);
+  const el = (tag, text, cls) => {const e=document.createElement(tag); if (text!==null) e.textContent=text; if (cls) e.className=cls; return e;};
+  let decks=STARTERS.map(Engine.validate), deck=decks[0], records=[], sequence=[], at=0, pending=null;
+  let view="home";
+  const setStatus=(text)=>{$("status").textContent=text; $("status").hidden=!text;};
+  function show(next) {
+    ["home","quiz","result"].forEach(id=>$(id).hidden=id!==next);
+    $("hero").hidden=next!=="home";
+    document.querySelector("main").classList.toggle("padtop",next!=="home");
+    view=next;
+    renderMap();
+  }
+  function renderMap() {
+    const rows=Engine.analyze(deck,records);
+    const list=$("topicList");
+    list.replaceChildren();
+    $("coverMeta").textContent=rows.filter(r=>r.seen).length+" / "+rows.length+" topics attempted";
+    for (const r of rows) {
+      const item=el("li",null), line=el("div",null,"row");
+      line.append(el("span",r.topic),el("small",r.seen+"/"+r.total,"nums"));
+      const dots=el("div",null,"topic-progress"); dots.setAttribute("aria-label",r.got+" got it, "+(r.fix+r.spelling)+" review, "+r.skip+" skipped, "+(r.total-r.seen)+" not tried");
+      for (let i=0;i<r.total && i<24;i++) {
+        const c = i<r.got ? "got" : i<r.got+r.fix+r.spelling ? "fix" : i<r.seen ? "skip" : "";
+        const bit=el("span",null,"bit "+c); bit.setAttribute("aria-hidden","true"); dots.append(bit);
+      }
+      item.append(line,dots); list.append(item);
+    }
+  }
+  function renderChoices() {
+    $("deckSelect").replaceChildren(...decks.map((d,i)=>{const o=el("option",d.title);o.value=i;return o;}));
+    $("deckSelect").value=decks.indexOf(deck);
+    $("deckMeta").textContent=Engine.analyze(deck,[]).length+" topics · "+deck.cards.length+" questions";
+    $("shareDeck").disabled=!["http:","https:"].includes(location.protocol);
+    $("shareHint").textContent=$("shareDeck").disabled ? "Offline file: download your deck to share it."
+       : "A deck link includes questions and answers, not results. Only share content you can share publicly.";
+  }
+  function start(mode) {
+    setStatus("");
+    if (mode!=="retry") records=Array(deck.cards.length).fill(null);
+    const chosen=Engine.order(deck,mode,records);
+    if (!chosen.length) return;
+    sequence=chosen; at=0; pending=null;
+    show("quiz"); question();
+  }
+  function question() {
+    const card=deck.cards[sequence[at]];
+    $("counter").textContent="Question "+(at+1)+" / "+sequence.length;
+    $("topic").textContent=card.topic;
+    $("bar").style.width=(at/sequence.length*100)+"%";
+    $("question").textContent=card.prompt;
+    $("answer").value=""; $("answer").disabled=false;
+    $("answerForm").hidden=false; $("feedback").hidden=true; $("nextWrap").hidden=true;
+    pending=null;
+    $("question").focus();
+  }
+  function check(skip=false) {
+    if (pending!==null) return;
+    const card=deck.cards[sequence[at]], input=$("answer").value;
+    if (!skip && !input.trim()) { $("answer").focus(); return; }
+    pending=skip ? "skip" : Engine.grade(card,input);
+    const f=$("feedback");
+    f.className="feedback "+(pending==="got"?"ok":pending==="review"?"":"problem");
+    const title={got:"Got it.",miss:"Review this one.",skip:"Skipped for this run.",spelling:"Almost. Check the spelling.",review:"Compare with the model answer."}[pending];
+    f.replaceChildren(el("p",title),el("p","Model answer: "+card.answers.join(" / ")));
+    if (!skip && pending!=="got") f.append(el("p","You wrote: "+input,"muted"));
+    if (card.note) f.append(el("p",card.note,"muted"));
+    $("answerForm").hidden=true; f.hidden=false; $("nextWrap").hidden=false;
+    $("override").hidden=!["review","miss","spelling"].includes(pending);
+    $("override").textContent=pending==="review"?"Count as correct":"Accept my wording";
+    $("correctDown").hidden=pending!=="review";
+    $("next").hidden=pending==="review";
+    $("next").textContent=at===sequence.length-1 ? "See study plan" : "Next question";
+    ($(pending==="review"?"override":"next")).focus();
+  }
+  function commit(value=pending) {
+    if (value===null || value==="review") return;
+    records[sequence[at]]=value; at++;
+    if (at>=sequence.length) result(); else { renderMap(); question(); }
+  }
+  function result() {
+    if (view==="quiz" && pending!==null && pending!=="review" && at<sequence.length) records[sequence[at]]=pending;
+    pending=null;
+    show("result");
+    const rows=Engine.analyze(deck,records);
+    const count=k=>rows.reduce((n,r)=>n+r[k],0);
+    $("score").textContent=count("got")+" / "+count("seen");
+    $("verdict").textContent=count("got")+" got it · "+(count("fix")+count("spelling"))+" to review · "+count("skip")+" skipped · "+(deck.cards.length-count("seen"))+" not tried.";
+    $("retry").disabled=Engine.order(deck,"retry",records).length===0;
+    plan();
+    $("resultTitle").focus();
+  }
+  function plan() {
+    const parts=Engine.plan(Engine.analyze(deck,records), $("budget").value);
+    const node=$("plan"); node.replaceChildren();
+    for (const part of parts) {
+      const item=el("article",null,"summary-item");
+      item.append(el("strong",part.minutes+" min · "+part.topic),el("p",part.action));
+      if (part.sample) item.append(el("p",part.sample,"muted"));
+      node.append(item);
+    }
+    if (!parts.length) node.append(el("p","You got every question in this deck. Try a fresh deck or come back tomorrow.","muted"));
+  }
+  function add(next) {
+    decks=decks.slice(0,STARTERS.length).concat(next);
+    deck=next; records=[]; renderChoices(); show("home"); $("builder").open=false; setStatus("Loaded "+deck.title+".");
+  }
+  function file(filename, data) {
+    const url=URL.createObjectURL(data); const link=el("a",null); link.download=filename; link.href=url;
+    document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),4000);
+  }
+  function saveReceipt() {
+    const c=document.createElement("canvas");c.width=1200;c.height=630;
+    const g=c.getContext("2d"); if (!g) {setStatus("This browser cannot create a study card.");return;}
+    const cut=(s,w)=>{if(g.measureText(s).width<=w)return s; const a=Array.from(s);while(a.length&&g.measureText(a.join("")+"…").width>w)a.pop();return a.join("")+"…";};
+    const draw=(s,x,y,style,color,w=1040)=>{g.font=style;g.fillStyle=color;g.fillText(cut(s,w),x,y);};
+    g.fillStyle="#101522";g.fillRect(0,0,1200,630);g.fillStyle="#d8fd79";g.fillRect(0,0,1200,14);
+    draw("BLINDSPOT SPRINT   /   STUDY RECEIPT",70,91,"700 27px system-ui","#d8fd79");
+    draw(deck.title,70,158,"700 41px system-ui","#f7f5ef");
+    const rows=Engine.analyze(deck,records);
+    draw($("score").textContent+"   got it",70,264,"800 77px system-ui","#d8fd79");
+    draw(rows.filter(r=>r.seen).length+" of "+rows.length+" topics attempted",70,314,"400 29px system-ui","#bbc3d6");
+    g.strokeStyle="#374057";g.beginPath();g.moveTo(70,354);g.lineTo(1128,354);g.stroke();
+    const parts=Engine.plan(rows,$("budget").value);
+    if(!parts.length) draw("All questions in this deck done.",70,429,"600 35px system-ui","#f7f5ef");
+    parts.forEach((part,i)=>draw(part.minutes+" min  ·  "+part.topic,70,419+i*53,"650 32px system-ui","#f7f5ef"));
+    draw("No names. No answers. Just what to revise next.",70,586,"500 24px system-ui","#bbc3d6");
+    c.toBlob(blob=>{if(blob) file("blindspot-study-card.png",blob);else setStatus("The card couldn't be created.");},"image/png");
+  }
+  $("deckSelect").addEventListener("change",()=>{deck=decks[Number($("deckSelect").value)];records=[];setStatus("");renderChoices();renderMap();});
+  $("quick").onclick=()=>start("quick");
+  $("full").onclick=()=>start("full");
+  $("retry").onclick=()=>start("retry");
+  $("check").onclick=null;
+  $("answerForm").onsubmit=e=>{e.preventDefault();check();};
+  $("answer").onkeydown=e=>{if (e.key==="Enter"&&(e.ctrlKey||e.metaKey)) {e.preventDefault();check();}};
+  $("skip").onclick=()=>check(true);
+  $("next").onclick=()=>commit();
+  $("override").onclick=()=>commit("got");
+  $("correctDown").onclick=()=>commit("miss");
+  $("end").onclick=result;
+  $("budget").onchange=plan;
+  $("saveCard").onclick=saveReceipt;
+  $("homeBtn").onclick=()=>{setStatus("");show("home");$("quick").focus();};
+  $("fillExample").onclick=()=>{$("custom").value="My revision deck\nGeography\tWhat is the capital of Ireland?\tDublin\nMaths\tWhat is 7 × 8?\t56\tSeven groups of eight.";$("importError").hidden=true;};
+  const err=(e)=>{$("importError").textContent=e.message||String(e);$("importError").hidden=false;};
+  $("loadText").onclick=()=>{try{add(Engine.parse($("custom").value));$("importError").hidden=true;}catch(e){err(e);}};
+  $("importFile").onchange=async e=>{
+    const f=e.target.files[0];if(!f)return;
+    try{if(f.size>524288)throw Error("Choose a file smaller than 512 KiB.");add(Engine.parse(await f.text()));$("importError").hidden=true;}catch(x){err(x);}finally{e.target.value="";}
+  };
+  $("getDeck").onclick=()=>file("blindspot-deck.json",new Blob([JSON.stringify(deck,null,2)],{type:"application/json"}));
+  $("shareDeck").onclick=async()=>{
+    try {
+      const url=new URL(location.href);url.search="";url.hash="deck="+Engine.linkData(deck);
+      if (!navigator.clipboard) throw Error("Clipboard is unavailable here. Download the deck instead.");
+      await navigator.clipboard.writeText(url.href);
+      setStatus("Deck link copied. Only share material you have permission to share.");
+    } catch(e) {setStatus(e.message);}
+  };
+  if(location.hash.startsWith("#deck=")){
+    try{add(Engine.fromLink(location.hash.slice(6)));}catch(e){setStatus(e.message);}
+  }
+  renderChoices();show("home");
+})();
+</script>
+</body></html>
